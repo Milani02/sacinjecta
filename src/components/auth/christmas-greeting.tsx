@@ -1,13 +1,19 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { Cormorant_Garamond, Great_Vibes } from "next/font/google";
+import localFont from "next/font/local";
 
-const script = Great_Vibes({ weight: "400", subsets: ["latin"], display: "swap" });
-const serif = Cormorant_Garamond({
-  weight: ["500", "600"],
-  style: ["normal", "italic"],
-  subsets: ["latin"],
+// Fontes locais: o next/font/google quebrava o build no servidor de deploy.
+const script = localFont({
+  src: "../../fonts/great-vibes.woff2",
+  weight: "400",
+  display: "swap",
+});
+const serif = localFont({
+  src: [
+    { path: "../../fonts/cormorant-garamond.woff2", weight: "300 700", style: "normal" },
+    { path: "../../fonts/cormorant-garamond-italic.woff2", weight: "300 700", style: "italic" },
+  ],
   display: "swap",
 });
 
