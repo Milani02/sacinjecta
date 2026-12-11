@@ -4,12 +4,12 @@ import { useEffect, useRef } from "react";
 import localFont from "next/font/local";
 
 // Fontes locais: o next/font/google quebrava o build no servidor de deploy.
-const script = localFont({
+const greatVibes = localFont({
   src: "../../fonts/great-vibes.woff2",
   weight: "400",
   display: "swap",
 });
-const serif = localFont({
+const cormorant = localFont({
   src: [
     { path: "../../fonts/cormorant-garamond.woff2", weight: "300 700", style: "normal" },
     { path: "../../fonts/cormorant-garamond-italic.woff2", weight: "300 700", style: "italic" },
@@ -81,7 +81,7 @@ export function ChristmasGreeting() {
       />
 
       <div
-        className={`${serif.className} xmas-fade-up relative flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.4em] text-amber-700`}
+        className={`${cormorant.className} xmas-fade-up relative flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.4em] text-amber-700`}
       >
         <Sparkle className="size-3" />
         Boas Festas
@@ -91,7 +91,7 @@ export function ChristmasGreeting() {
       <div className="relative">
         <h2
           ref={titleRef}
-          className={`${script.className} xmas-write xmas-title px-6 py-1 text-8xl leading-[1.25]`}
+          className={`${greatVibes.className} xmas-write xmas-title px-6 py-1 text-8xl leading-[1.25]`}
         >
           Feliz Natal
         </h2>
@@ -113,7 +113,7 @@ export function ChristmasGreeting() {
 
       <div className="xmas-fade-up relative mt-1 flex items-center gap-3" style={{ animationDelay: "2.5s" }}>
         <span className="h-px w-12" style={{ background: "linear-gradient(90deg, transparent, #d97706)" }} aria-hidden />
-        <p className={`${serif.className} text-3xl font-medium italic tracking-wide text-emerald-900`}>
+        <p className={`${cormorant.className} text-3xl font-medium italic tracking-wide text-emerald-900`}>
           e um Próspero Ano Novo
         </p>
         <span className="h-px w-12" style={{ background: "linear-gradient(90deg, #d97706, transparent)" }} aria-hidden />
